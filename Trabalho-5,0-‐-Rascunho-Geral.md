@@ -5,13 +5,14 @@ Trabalho - 5,0!
 Definir:
 <br>
 <br>
-- Nome da Empresa: High Comunication LTDA
+Nome da Empresa: High Comunication LTDA
 <br>
-- Nome do Software: Horus
+Nome do Software: Horus
 <br>
-- Software: Plataforma de Atendimento Omnichannel
+Software: Plataforma de Atendimento Omnichannel
 <br>
-- Missão da Empresa: Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade.
+Missão da Empresa: Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade.
+<br>
 <br>
 1. Qual o negócio da empresa: <br>
 - atendimento ao cliente

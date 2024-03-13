@@ -26,6 +26,7 @@ _Praticidade no atendimento em um único acesso._
 Qual é o diferencial competitivo em relação à concorrência?<br>
 _Integração com ferramentas de IA._
 <br>
+<br>
 Elabore uma frase curta que representa os aspectos definidos de maneira clara objetiva<br>
 Missão: **_Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade._**
 <br>

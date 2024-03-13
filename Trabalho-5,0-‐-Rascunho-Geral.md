@@ -6,7 +6,9 @@ Tema: Plataforma de atendimento Omnichannel
 <br>
 <br>
 - Nome: Hórus
+<br>
 - Software: Plataforma de Atendimento Omnichannel
+<br>
 - Missão da Empresa: Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade.
 <br>
 1. Qual o negócio da empresa: <br>
@@ -24,7 +26,6 @@ Tema: Plataforma de atendimento Omnichannel
 5. Elabore uma frase curta que representa os aspectos definidos de maneira clara objetiva<br>
 - Missão: Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade.
 <br><br>
-***
 <br><br>
 ### Exercício: ate 22/03
 <br><br>

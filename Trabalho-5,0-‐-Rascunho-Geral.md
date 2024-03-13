@@ -1,6 +1,6 @@
 Trabalho - 5,0!
 
-### Tema: Plataforma de atendimento Omnichannel
+# Tema: Plataforma de atendimento Omnichannel
 
 Definir:
 <br>
@@ -29,7 +29,7 @@ Definir:
 <br><br>
 ## Exercício: ate 22/03
 <br><br>
-1 - Defina os VALORES da sua empresa (ao menos 10)
+### 1 - Defina os VALORES da sua empresa (ao menos 10)
 <br>
 R:
 <br>
@@ -73,8 +73,9 @@ Buscar constantemente novas maneiras de melhorar e aprimorar a plataforma é ess
 **Sustentabilidade**:
 
 Integrar práticas ecológicas em toda a operação da empresa pode incluir a adoção de tecnologias mais eficientes em termos de energia, a redução do desperdício de recursos e o apoio a iniciativas de conservação ambiental.
-
-2 - Resumo (3 linhas)
+<br>
+<br>
+### 2 - Resumo (3 linhas)
 <br>
 R: A empresa está focada na excelência e na transparência, colocando o cliente no centro de suas operações omnichannel. Prioriza a inovação constante, mantendo a segurança dos dados dos clientes e promovendo práticas sustentáveis. Além disso, valoriza a diversidade e a inclusão, sendo ágil em adaptar-se às mudanças do mercado e responsável em contribuir positivamente para a comunidade.
 <br><br>

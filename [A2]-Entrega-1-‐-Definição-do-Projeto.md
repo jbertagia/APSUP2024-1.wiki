@@ -1,3 +1,8 @@
+### Crie nomes para Empresa e Software.
+
+- **Empresa**: _High Comunication LTDA_.
+- **Software**: **_Horus_**
+
 ### 1 Defina a MISSÃO da sua empresa.
 
 - _Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade._

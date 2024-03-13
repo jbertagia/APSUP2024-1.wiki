@@ -9,7 +9,7 @@ Para postar atividades:
 * RGM **37996622** - Vinicius Mulling
 * RGM **36926922** - Lucas Enildo Nogueira Salgado
 
-## [A2]
+## Atividades: [A2] Entrega 1 ‐ Definição do Projeto
 
 ### 1] Crie nomes para Empresa e Software.
 

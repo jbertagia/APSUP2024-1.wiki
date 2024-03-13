@@ -5,7 +5,7 @@ Tema: Plataforma de atendimento Omnichannel
 Definir:
 <br>
 <br>
-- Nome:
+- Nome: Hórus
 - Software: Plataforma de Atendimento Omnichannel
 - Missão da Empresa: Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade.
 <br>

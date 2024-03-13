@@ -14,20 +14,20 @@ Software: Plataforma de Atendimento Omnichannel.
 Missão da Empresa: Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade.
 <br>
 <br>
-1. Qual o negócio da empresa: 
+Qual o negócio da empresa: 
 <br>
 Atendimento ao cliente.
 <br>
-2. Quem é o seu cliente: <br>
+Quem é o seu cliente: <br>
 Empresas de atendimento cliente independente do ramo.
 <br>
-3. Qual o principal benefício que sua empresa entrega ao cliente?<br>
+Qual o principal benefício que sua empresa entrega ao cliente?<br>
 Praticidade no atendimento em um único acesso.
 <br>
-4. Qual é o diferencial competitivo em relação à concorrência?<br>
+Qual é o diferencial competitivo em relação à concorrência?<br>
 Integração com ferramentas de IA.
 <br>
-5. Elabore uma frase curta que representa os aspectos definidos de maneira clara objetiva<br>
+Elabore uma frase curta que representa os aspectos definidos de maneira clara objetiva<br>
 Missão: Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade.
 <br>
 <br>

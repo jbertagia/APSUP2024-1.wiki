@@ -23,9 +23,9 @@ Definir:
 <br>
 5. Elabore uma frase curta que representa os aspectos definidos de maneira clara objetiva<br>
 - Missão: Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade.
-<br>
+<br><br>
 Exercício: ate 22/03
-<br>
+<br><br>
 1 - Defina os VALORES da sua empresa (ao menos 10)
 <br>
 R:

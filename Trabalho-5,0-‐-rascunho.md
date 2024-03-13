@@ -68,6 +68,7 @@ R:
 * - Integrar práticas ecológicas em toda a operação da empresa pode incluir a adoção de tecnologias mais eficientes em termos de energia, a redução do desperdício de recursos e o apoio a iniciativas de conservação ambiental.
 
 2 - Resumo (3 linhas)
+<br>
 R: A empresa está focada na excelência e na transparência, colocando o cliente no centro de suas operações omnichannel. Prioriza a inovação constante, mantendo a segurança dos dados dos clientes e promovendo práticas sustentáveis. Além disso, valoriza a diversidade e a inclusão, sendo ágil em adaptar-se às mudanças do mercado e responsável em contribuir positivamente para a comunidade.
 
 Descrição detalhada do que o software fará, contendo

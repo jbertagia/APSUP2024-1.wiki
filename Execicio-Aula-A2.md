@@ -1,6 +1,6 @@
 Defina a MISSÃO da sua empresa.
 
-- Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade.
+- _Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade._
 
 Defina a VISÃO da sua empresa.
 

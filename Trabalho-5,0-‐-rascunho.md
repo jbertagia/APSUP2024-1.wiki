@@ -4,10 +4,9 @@ Tema: Plataforma de atendimento Omnichannel
 
 Definir:
 <br>
+<br>
 - Nome:
-<br>
 - Software: Plataforma de Atendimento Omnichannel
-<br>
 - Missão da Empresa: Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade.
 <br>
 1. Qual o negócio da empresa: 

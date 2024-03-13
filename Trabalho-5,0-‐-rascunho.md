@@ -32,6 +32,7 @@ Exercício: ate 22/03
 <br>
 R:
 <br>
+<br>
 * **Customer-Centricity (Centrada no Cliente):**
 
 Na plataforma de atendimento omnichannel, o foco no cliente é fundamental. Isso significa que todas as funcionalidades, recursos e decisões de design são pensados com o objetivo de melhorar a experiência do cliente, independentemente do canal que ele escolha para se comunicar.

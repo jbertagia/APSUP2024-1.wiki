@@ -72,9 +72,9 @@ Integrar práticas ecológicas em toda a operação da empresa pode incluir a ad
 2 - Resumo (3 linhas)
 <br>
 R: A empresa está focada na excelência e na transparência, colocando o cliente no centro de suas operações omnichannel. Prioriza a inovação constante, mantendo a segurança dos dados dos clientes e promovendo práticas sustentáveis. Além disso, valoriza a diversidade e a inclusão, sendo ágil em adaptar-se às mudanças do mercado e responsável em contribuir positivamente para a comunidade.
-<br>
+<br><br>
 Descrição detalhada do que o software fará, contendo:
-<br>
+<br><br>
 - Como o software funcionará
 <br>
 R: Disponibiliza um acesso web ao sistema onde o 'agente' irá se logar e ter suas filas de atendimento configuradas de acordo com o meio que faz o atendimento. O servidor contem o sistema Linux (Debian) e o a plataforma é desenvolvida em Asterisk, banco de dados PostgrSQL e MongoDB e aplicações em PHP e HTML.

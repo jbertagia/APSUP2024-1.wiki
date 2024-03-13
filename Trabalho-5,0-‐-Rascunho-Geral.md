@@ -1,8 +1,8 @@
 Trabalho - 5,0!
 
-Tema: Plataforma de atendimento Omnichannel
+### Tema: Plataforma de atendimento Omnichannel
 
-### Definir:
+Definir:
 <br>
 <br>
 - Nome: Hórus
@@ -27,7 +27,7 @@ Tema: Plataforma de atendimento Omnichannel
 - Missão: Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade.
 <br><br>
 <br><br>
-### Exercício: ate 22/03
+## Exercício: ate 22/03
 <br><br>
 1 - Defina os VALORES da sua empresa (ao menos 10)
 <br>

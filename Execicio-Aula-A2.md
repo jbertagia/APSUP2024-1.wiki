@@ -1,12 +1,12 @@
-### Defina a MISSÃO da sua empresa.
+### 1 Defina a MISSÃO da sua empresa.
 
 - _Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade._
 
-### Defina a VISÃO da sua empresa.
+### 2 Defina a VISÃO da sua empresa.
 
 - _Nossa visão é ser o principal facilitador da comunicação entre os sistemas de atendimento ao cliente_
 
-### Defina os VALORES da sua empresa (ao menos 10).
+### 3 Defina os VALORES da sua empresa (ao menos 10).
 
 * _Priorizar a satisfação do cliente em todos os canais._
 * _Comunicação aberta e clara para construir confiança._

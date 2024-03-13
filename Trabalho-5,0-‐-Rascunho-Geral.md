@@ -5,7 +5,9 @@ Trabalho - 5,0!
 Definir:
 <br>
 <br>
-- Nome: Hórus
+- Nome da Empresa: High Comunication LTDA
+<br>
+- Nome do Software: Horus
 <br>
 - Software: Plataforma de Atendimento Omnichannel
 <br>
@@ -25,10 +27,6 @@ Definir:
 <br>
 5. Elabore uma frase curta que representa os aspectos definidos de maneira clara objetiva<br>
 - Missão: Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade.
-<br>
-<br>
-
-## Exercício: ate 22/03
 
 <br>
 <br>

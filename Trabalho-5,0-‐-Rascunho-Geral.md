@@ -1,24 +1,23 @@
 Trabalho - 5,0!
-
 # Tema: Plataforma de atendimento Omnichannel
 
-Definir:
+### Definir:
 <br>
 <br>
 Nome da Empresa: High Comunication LTDA.
 <br>
-Nome do Software: Horus.
+Nome do Software: Hórus.
 <br>
 Software: Plataforma de Atendimento Omnichannel.
 <br>
-Missão da Empresa: Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade.
+Missão da Empresa: Proporcionar através da integração de diversos canais um atendimento de excelência e qualidade.
 <br>
 <br>
-Qual o negócio da empresa: <br>
+Qual o negócio da empresa? <br>
 _Atendimento ao cliente._
 <br>
-Quem é o seu cliente: <br>
-_Empresas de atendimento cliente independente do ramo._
+Quem é o seu cliente? <br>
+_Empresas de atendimento ao cliente independente do ramo._
 <br>
 Qual o principal benefício que sua empresa entrega ao cliente?<br>
 _Praticidade no atendimento em um único acesso._
@@ -28,7 +27,7 @@ _Integração com ferramentas de IA._
 <br>
 <br>
 Elabore uma frase curta que representa os aspectos definidos de maneira clara objetiva<br>
-Missão: **_Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade._**
+Missão: **_Proporcionar através da integração de diversos canais um atendimento de excelência e qualidade._**
 <br>
 <br>
 ### 1 - Defina os VALORES da sua empresa (ao menos 10)
@@ -37,7 +36,7 @@ R:
 <br>
 **Customer-Centricity (Centrada no Cliente)**:
 
-Na plataforma de atendimento omnichannel, o foco no cliente é fundamental. Isso significa que todas as funcionalidades, recursos e decisões de design são pensados com o objetivo de melhorar a experiência do cliente, independentemente do canal que ele escolha para se comunicar.
+Na plataforma de atendimento omnichannel, o foco no cliente é fundamental. Isso significa que todas as funcionalidades, recursos e decisões de design são pensados com o objetivo de melhorar a experiência do cliente, independentemente do canal cujo qual o mesmo escolha para se comunicar.
 
 **Transparência**:
 
@@ -49,7 +48,7 @@ A empresa pode demonstrar responsabilidade social contribuindo para a comunidade
 
 **Excelência**:
 
-Buscar a excelência em tudo o que faz é crucial para fornecer uma plataforma de atendimento omnichannel de alta qualidade. Isso inclui desde o design intuitivo da interface do usuário até o suporte técnico ágil e eficaz.
+Buscar a excelência em tudo o que faz é crucial para fornecer uma plataforma de atendimento omnichannel de alta qualidade. Isso inclui desde o design intuitivo na interface do usuário até o suporte técnico ágil e eficaz.
 
 **Flexibilidade**:
 
@@ -94,7 +93,7 @@ R: qualquer colaborador de empresa que tenha a necessidade de um contato com cli
 <br>
 - Qual o diferencial? Por que o software é relevante?
 <br>
-R: O atendimento fica consentrado em apenas uma aba, o atendente não precisará ficar utilizando um ambiente para cada tipo de atendimento
+R: O atendimento fica concentrado em apenas uma aba, o atendente não precisará ficar utilizando um ambiente para cada tipo de atendimento
 <br>
 - Em quais plataformas será lançado (ios, Android, Web):
 <br>

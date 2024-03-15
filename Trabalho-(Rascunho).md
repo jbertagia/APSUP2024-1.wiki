@@ -91,7 +91,7 @@ R: qualquer colaborador de empresa que tenha a necessidade de um contato com cli
 
 - Qual o diferencial? Por que o software é relevante?
 
-R: O atendimento fica concentrado em apenas uma aba, o atendente não precisará ficar utilizando um ambiente para cada tipo de atendimento
+R: O atendimento fica consentrado em apenas uma aba, o atendente não precisará ficar utilizando um ambiente para cada tipo de atendimento
 
 - Em quais plataformas será lançado (ios, Android, Web):
 

@@ -28,7 +28,7 @@ Elabore uma frase curta que representa os aspectos definidos de maneira clara ob
 Missão: **Proporcionar através da integração de diversos canais um atendimento de excelência e qualidade.**
 
 
-1 - Defina os VALORES da sua empresa (ao menos 10)
+# 1 - Defina os VALORES da sua empresa (ao menos 10)
 
 R:
 
@@ -74,7 +74,7 @@ Integrar práticas ecológicas em toda a operação da empresa pode incluir a ad
 
 
 
-2 - Resumo (3 linhas)
+# 2 - Resumo (3 linhas)
 
 
 R: A empresa está focada na excelência e na transparência, colocando o cliente no centro de suas operações omnichannel. Prioriza a inovação constante, mantendo a segurança dos dados dos clientes e promovendo práticas sustentáveis. Além disso, valoriza a diversidade e a inclusão, sendo ágil em adaptar-se às mudanças do mercado e responsável em contribuir positivamente para a comunidade.

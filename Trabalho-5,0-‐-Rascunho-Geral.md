@@ -12,7 +12,7 @@ Missão da Empresa: Proporcionar através da integração de diversos canais um 
 <br>
 <br>
 Qual o negócio da empresa? <br>
-Atendimento ao cliente.
+_Atendimento ao cliente._
 <br>
 Quem é o seu cliente? <br>
 Empresas de atendimento ao cliente independente do ramo.

@@ -15,13 +15,13 @@ Qual o negócio da empresa? <br>
 Atendimento ao cliente.
 <br>
 Quem é o seu cliente? <br>
-_Empresas de atendimento ao cliente independente do ramo._
+Empresas de atendimento ao cliente independente do ramo.
 <br>
 Qual o principal benefício que sua empresa entrega ao cliente?<br>
-_Praticidade no atendimento em um único acesso._
+Praticidade no atendimento em um único acesso.
 <br>
 Qual é o diferencial competitivo em relação à concorrência?<br>
-_Integração com ferramentas de IA._
+Integração com ferramentas de IA.
 <br>
 <br>
 Elabore uma frase curta que representa os aspectos definidos de maneira clara objetiva<br>

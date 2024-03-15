@@ -1,7 +1,5 @@
 Trabalho - 5,0!
 # Tema: Plataforma de atendimento Omnichannel
-
- Definir:
 <br>
 <br>
 Nome da Empresa: High Comunication LTDA.

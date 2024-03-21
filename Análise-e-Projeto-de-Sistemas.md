@@ -37,5 +37,7 @@ Welcome to the APSUP2024-1 wiki!
 * _Buscar constantemente maneiras de melhorar e evoluir._
 * _Integrar práticas ecológicas nas operações._
 
+## Atividades: [A2] Entrega 2 ‐ BPMN (as is & to be)
 
+![AS IS](https://drive.google.com/file/d/1I-hrg4CliSGo2UV6GyTr9KfpgxuFyIf9/view?usp=drive_link)
 

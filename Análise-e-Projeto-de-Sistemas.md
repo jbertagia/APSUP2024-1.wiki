@@ -39,5 +39,5 @@ Welcome to the APSUP2024-1 wiki!
 
 ## Atividades: [A2] Entrega 2 ‐ BPMN (as is & to be)
 
-![AS IS](https://drive.google.com/file/d/1I-hrg4CliSGo2UV6GyTr9KfpgxuFyIf9/view?usp=drive_link)
+![BMPN_AS IS](https://drive.google.com/file/d/1I-hrg4CliSGo2UV6GyTr9KfpgxuFyIf9/view?usp=sharing)
 

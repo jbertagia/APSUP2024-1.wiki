@@ -41,10 +41,8 @@ Welcome to the APSUP2024-1 wiki!
 
 [BPMN - as is](https://drive.google.com/file/d/1I-hrg4CliSGo2UV6GyTr9KfpgxuFyIf9/view?usp=sharing)
 
-![Diagrama AS IS](https://ibb.co/L0xc1Jb)
-
-[[https://i.ibb.co/Qn8DX74/Atividade02-TOBE.jpg|alt=octocat]]
+![Diagrama AS IS](https://i.ibb.co/Qn8DX74/Atividade02-TOBE.jpg)
 
 [BMPN - to be](https://drive.google.com/file/d/10iwupeMGehemXjeI03N-oQQbiBdUbbXa/view?usp=sharing)
 
-![Diagrama - TO BE](https://ibb.co/pZWhn6S)
+![Diagrama - TO BE](https://i.ibb.co/7SnZKR8/Atividade02-ASIS.jpg)

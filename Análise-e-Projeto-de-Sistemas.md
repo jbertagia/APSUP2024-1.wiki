@@ -43,6 +43,8 @@ Welcome to the APSUP2024-1 wiki!
 
 ![Diagrama AS IS](https://ibb.co/L0xc1Jb)
 
+[[https://i.ibb.co/Qn8DX74/Atividade02-TOBE.jpg|alt=octocat]]
+
 [BMPN - to be](https://drive.google.com/file/d/10iwupeMGehemXjeI03N-oQQbiBdUbbXa/view?usp=sharing)
 
 ![Diagrama - TO BE](https://ibb.co/pZWhn6S)

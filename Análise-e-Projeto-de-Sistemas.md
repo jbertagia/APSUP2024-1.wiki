@@ -45,4 +45,4 @@ Welcome to the APSUP2024-1 wiki!
 
 [BMPN - to be](https://drive.google.com/file/d/10iwupeMGehemXjeI03N-oQQbiBdUbbXa/view?usp=sharing)
 
-<a href="https://ibb.co/bQXLL96"><img src="https://i.ibb.co/bQXLL96/Atividade02-TOBE-drawio.png" alt="Atividade02-TOBE-drawio" border="0" /></a>
+![Diagrama TO BE](https://i.ibb.co/rFHMMrQ/Atividade02-TOBE-drawio.png)

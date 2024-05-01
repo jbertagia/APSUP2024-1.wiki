@@ -1,12 +1,14 @@
-Welcome to the APSUP2024-1 wiki!
+**PLATAFORMA HÓRUS**
 
-# Integrantes do Grupo
+<details>
+<summary># Integrantes do Grupo</summary>
 
 * RGM **37108182** - Anderson Torres Junior
 * RGM **36913103** - Eduardo Diego Salustiano
 * RGM **37298135** - João Paulo Bertagia
 * RGM **38988879** - Matheus Gustavo Saldanha
 * RGM **37996622** - Vinicius Mulling
+</details>
 
 ## Atividades: [A2] Entrega 1 ‐ Definição do Projeto
 

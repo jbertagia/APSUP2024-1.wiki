@@ -69,6 +69,58 @@ Welcome to the APSUP2024-1 wiki!
 
 ### Requisitos Funcionais
 
+|RQF01 | Atendimento por Voz |
+|------|---------------------|
+|Função | Atendimento ao cliente via ligação. |
+|Descrição | Realizar o atendimento de clientes através do canal de voz. |
+|Entradas | Número receptivo (fixo ou móvel); URA. |
+|Origem | Cliente entrando em contato por telefone. | 
+|Saídas | Leitura da opção informada na URA; Leitura dos dados do cliente (nome, CPF); Leitura de outros dados configurados nos componentes da URA. |
+|Destino | Agente responsável; População do Dashboard de supervisão; Gravação do áudio da ligação; Armazenamento em banco de dados para geração de relatórios. |
+|Ação | Vocaliza menu de atendimento e solicita dados de identificação do cliente, gera um protocolo de atendimento, direciona atendimento para ramal do agente, grava a conversa, finaliza atendimento, gera gravação da conversa. |
+|Pré Condição | Entrar em contato pelo telefone receptivo. |
+|Pós Condição | Gerar protocolo de atendimento e gravação da ligação. |
+|Efeitos | Colaterais Má qualidade do áudio devido a condições adversas da telefonia do cliente ou de massivas das operadoras fornecedoras de linha telefônica. |
+
+|RQF02 | Relatório de Atendimento |
+|------|--------------------------|
+|Função | Gerar relatórios personalizados. |
+|Descrição | Possibilitar a geração e exportação de relatórios dos atendimentos realizados, seja por voz, chat ou e-mail, por meio de um filtro. |
+|Entradas | Atendimentos já finalizados pelos agentes. |
+|Origem | Banco de Dados da plataforma. |
+|Saídas | Visualização em tela ou download. |
+|Destino | Tela do painel de administração ou planilha xlsx exportada. |
+|Ação | O supervisor seleciona o canal de atendimento e preenche os filtros que deseja (período, agente, protocolo, número do cliente) ou deixa os filtros em branco, trazendo todos os dados do canal selecionado na data atual como padrão. |
+|Pré Condição | Ter atendimentos finalizados. |
+|Pós Condição | Baixar o relatório gerado. |
+|Efeitos Colaterais | Geração de relatórios incompletos ou divergentes derivados de informações incorretas nos filtros. |
+
+|RQF03 | Atendimento por E-mail |
+|------|------------------------|
+|Função | Atendimento ao cliente via email. |
+|Descrição | Realizar o atendimento ao cliente por email. |
+|Entradas | Servidor de entrada. | 
+|Origem | Endereço do e-mail do cliente. |
+|Saída | Servidor de saída. |
+|Destino | E-mail do cliente. |
+|Ação | Agente recebe o e-mail, faz a tratativa e responde o cliente. |
+|Pré Condição | Ter uma caixa de e-mail configurada. |
+|Pós Condição | Resposta enviada ao cliente
+|Efeitos Colaterais | Atrasos na resposta devido ao tamanho de e-mails com anexos ou à complexidade das consultas dos clientes. |
+
+|RQF04 | Assistente de Chat (ChatBOT) |
+|------|------------------------------|
+|Função | Atendimento automático ao cliente. |
+|Descrição | Possibilidade de atendimento de clientes por chat (seja WhatsApp, direct do Instagram, Messenger, Telegram ou WebCHAT) através de um chatbot parametrizado. |
+|Entradas | WhatsApp, Instagram, Messenger, Telegram e WebChat. |
+|Origem | Mensagem do cliente. |
+|Saída | Robô. |
+|Destino | Tratativa selecionada pelo cliente. |
+|Ação | Cliente envia uma mensagem e um robô realiza um atendimento efetuando perguntas e solicitando dados ao cliente com a finalidade de resolver o problema ou a solicitação sem a necessidade de um agente. |
+|Pré Condição | Cliente enviar mensagem para um dos canais configurados. |
+|Pós Condição | Gera protocolo de atendimento e registro de conversa. |
+|Efeitos Colaterais | Devido a um fluxo de atendimento não previsto o robô pode não dar a sequência adequada ao atendimento automático. |
+
 ### Requisitos Não Funcionais
 
 ### Matriz de Rastreabilidade

@@ -159,3 +159,22 @@ Welcome to the APSUP2024-1 wiki!
 | RQNF16 | O **agente** deve **estacionar os atendimentos em standby**, **para receber novos atendimentos**. |
 
 ### Matriz de Rastreabilidade
+
+| | RQF01 | RQF02 | RQF03 | RQF04 | RQF05 |
+|-|-------|-------|-------|-------|-------|
+| US01 | | | | | |
+| US02 | | | | | |
+| US03 | | | | | |
+| US04 | | | | | |
+| US05 | | | | | |
+| US06 | | | | | |
+| US07 | | | | | |
+| US08 | | | | | |
+| US09 | | | | | |
+| US10 | | | | | |
+| US11 | | | | | |
+| US12 | | | | | |
+| US13 | | | | | |
+| US14 | | | | | |
+| US15 | | | | | |
+| US16 | | | | | |

@@ -46,21 +46,21 @@ Welcome to the APSUP2024-1 wiki!
 
 ## Atividades: [A2] Entrega 3 ‐ Requisitos do Sistema
 
-Glossário
-
-**Browser**: Navegador de Internet (Chrome, Firefox, Edge, Opera).
-**Centro de Cust**o – Setor, equipe ou grupo de trabalho.
-**ChatBOT**: Assistente de Chat, Robô de atendimento automático de mensagem.
-**Dashboard**: Painel de informações, Indicadores, Métricas.
-**HTTPS**: Hypertext Transfer Protocol Secure (Protocolo de Transferência de Hipertexto Seguro).
-**Login**: Início de Sessão no sistema com suas credenciais.
-**Logout**: Encerramento da Sessão.
-**PABX**: Servidor de telefonia.
-**Ramal**: Ferramenta de comunicação interna, Número direto do agente ou supervisor.
-**Sessão**: Período em que o Agente, Supervisor ou Administrador fica logado no sistema.
-**SSL**: Protocolo de segurança que cria um link criptografado entre um servidor Web e um navegador Web.
-**URA**: Unidade de Resposta Audível, Assistente de Voz;.
-**VOIP**: Tecnologia de telefonia através da conexão de internet.
+**Glossário**
+<br>
+<br>**Browser**: Navegador de Internet (Chrome, Firefox, Edge, Opera).
+<br>**Centro de Cust**o – Setor, equipe ou grupo de trabalho.
+<br>**ChatBOT**: Assistente de Chat, Robô de atendimento automático de mensagem.
+<br>**Dashboard**: Painel de informações, Indicadores, Métricas.
+<br>**HTTPS**: Hypertext Transfer Protocol Secure (Protocolo de Transferência de Hipertexto Seguro).
+<br>**Login**: Início de Sessão no sistema com suas credenciais.
+<br>**Logout**: Encerramento da Sessão.
+<br>**PABX**: Servidor de telefonia.
+<br>**Ramal**: Ferramenta de comunicação interna, Número direto do agente ou supervisor.
+<br>**Sessão**: Período em que o Agente, Supervisor ou Administrador fica logado no sistema.
+<br>**SSL**: Protocolo de segurança que cria um link criptografado entre um servidor Web e um navegador Web.
+<br>**URA**: Unidade de Resposta Audível, Assistente de Voz;.
+<br>**VOIP**: Tecnologia de telefonia através da conexão de internet.
 
 ### Estórias do Usuário (US - User Stories)
 

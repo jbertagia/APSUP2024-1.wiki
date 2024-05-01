@@ -74,7 +74,7 @@ Welcome to the APSUP2024-1 wiki!
 | US06 | Como **analista de dados**, eu **quero poder exportar relatórios** para **ter maior gerenciamento dos dados**. |
 | US07 | Como **analista de marketing**, eu **quero relatórios de utilização de módulos,** para **criar campanhas direcionadas**. |
 | US08 | Como **gerente de qualidade**, eu **quero criar templates de monitoria,** para **agilizar o feedback aos agentes**. |
-| US09 | Como **administrador**, eu **quero configUSr contas de e-mail,** para **direcionar os atendimentos aos agentes**. |
+| US09 | Como **administrador**, eu **quero configurar contas de e-mail,** para **direcionar os atendimentos aos agentes**. |
 | US10 | Como **supervisor**, eu **quero estar em cópia oculta dos e-mails enviados,** para **intervir no atendimento caso necessário**. |
 | US11 | Como **supervisor**, eu **quero baixar um arquivo com toda a tratativa do atendimento,** para **utilizar no feedback individual dos agentes**. |
 | US12 | Como **agente**, eu **quero ter uma lista de contatos,** para **ter mais agilidade no contato**. |

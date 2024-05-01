@@ -50,22 +50,22 @@ Welcome to the APSUP2024-1 wiki!
 
 | US | Descrição |
 |----|-----------|
-| UR-01 | Como **agente**, eu **quero atender clientes por telefone** para **realizar uma tratativa rápida**. |
-| UR-02 | Como **supervisor**, eu **quero monitorar as ligações** para **qualificar o atendimento realizado**. |
-| UR-03 | Como **supervisor**, eu **quero gerar relatórios** para **avaliar o atendimento dos agentes**. |
-| UR-04 | Como **agente**, eu **quero poder visualizar meu histórico de atendimento** para **acompanhar meu progresso**. |
-| US-05 | Como **supervisor**, eu **quero ter acesso a relatórios de desempenho** para **identificar pontos de melhoria no atendimento**. |
-| UR-06 | Como **analista de dados**, eu **quero poder exportar relatórios** para **ter maior gerenciamento dos dados**. |
-| UR-07 | Como **analista de marketing**, eu **quero relatórios de utilização de módulos,** para **criar campanhas direcionadas**. |
-| UR-08 | Como **gerente de qualidade**, eu **quero criar templates de monitoria,** para **agilizar o feedback aos agentes**. |
-| UR-09 | Como **administrador**, eu **quero configurar contas de e-mail,** para **direcionar os atendimentos aos agentes**. |
-| UR-10 | Como **supervisor**, eu **quero estar em cópia oculta dos e-mails enviados,** para **intervir no atendimento caso necessário**. |
-| UR-11 | Como **supervisor**, eu **quero baixar um arquivo com toda a tratativa do atendimento,** para **utilizar no feedback individual dos agentes**. |
-| UR-12 | Como **agente**, eu **quero ter uma lista de contatos,** para **ter mais agilidade no contato**. |
-| UR-13 | Como **administrador**, eu **quero programar o chatbot,** para **otimizar o fluxo de atendimento**. |
-| UR-14 | Como **agente**, eu **quero utilizar emojis,** para **personalizar o atendimento ao meu cliente**. |
-| UR-15 | Como **supervisor**, eu **quero visualizar o atendimento por chat em tempo real,** para **intervir no atendimento caso necessário**. |
-| UR-16 | Como **agente**, eu **quero ter acesso aos dados do cliente,** para **poder personalizar meu atendimento**. |
+| US01 | Como **agente**, eu **quero atender clientes por telefone** para **realizar uma tratativa rápida**. |
+| US02 | Como **supervisor**, eu **quero monitorar as ligações** para **qualificar o atendimento realizado**. |
+| US03 | Como **supervisor**, eu **quero gerar relatórios** para **avaliar o atendimento dos agentes**. |
+| US04 | Como **agente**, eu **quero poder visualizar meu histórico de atendimento** para **acompanhar meu progresso**. |
+| US05 | Como **supervisor**, eu **quero ter acesso a relatórios de desempenho** para **identificar pontos de melhoria no atendimento**. |
+| US06 | Como **analista de dados**, eu **quero poder exportar relatórios** para **ter maior gerenciamento dos dados**. |
+| US07 | Como **analista de marketing**, eu **quero relatórios de utilização de módulos,** para **criar campanhas direcionadas**. |
+| US08 | Como **gerente de qualidade**, eu **quero criar templates de monitoria,** para **agilizar o feedback aos agentes**. |
+| US09 | Como **administrador**, eu **quero configUSr contas de e-mail,** para **direcionar os atendimentos aos agentes**. |
+| US10 | Como **supervisor**, eu **quero estar em cópia oculta dos e-mails enviados,** para **intervir no atendimento caso necessário**. |
+| US11 | Como **supervisor**, eu **quero baixar um arquivo com toda a tratativa do atendimento,** para **utilizar no feedback individual dos agentes**. |
+| US12 | Como **agente**, eu **quero ter uma lista de contatos,** para **ter mais agilidade no contato**. |
+| US13 | Como **administrador**, eu **quero programar o chatbot,** para **otimizar o fluxo de atendimento**. |
+| US14 | Como **agente**, eu **quero utilizar emojis,** para **personalizar o atendimento ao meu cliente**. |
+| US15 | Como **supervisor**, eu **quero visualizar o atendimento por chat em tempo real,** para **intervir no atendimento caso necessário**. |
+| US16 | Como **agente**, eu **quero ter acesso aos dados do cliente,** para **poder personalizar meu atendimento**. |
 
 ### Requisitos Funcionais
 

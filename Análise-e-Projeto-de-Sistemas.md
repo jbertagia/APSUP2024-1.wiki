@@ -139,4 +139,23 @@ Welcome to the APSUP2024-1 wiki!
 
 ### Requisitos Não Funcionais
 
+| RGNF | Descrição |
+|------|-----------|
+| RQNF01 | O **agente** deve **permitir notificações do sistema operacional**, **para receber avisos importantes**. |
+| RQNF02 | O **agente** deve **dar permissão aos dispositivos de voz ao browser**, **para troca de áudio nas ligações**. |
+| RQNF03 | O **sistema** deve **finalizar as sessões inativas após 60 minutos**, **para garantir o logoff do agente**. |
+| RQNF04 | O **sistema** deve **garantir disponibilidade contínua**, **com um tempo de inatividade de no máximo 30 minutos**. |
+| RQNF05 | O **sistema** deve **garantir uma disponibilidade mínima de 99% do **sistema****, **durante todo o horário comercial**. |
+| RQNF06 | O **sistema** deve **responder a todas as requisições em menos de 5 segundos**. |
+| RQNF07 | O **sistema** deve **forçar o acesso via HTTPS**, **para garantir a segurança SSL**. |
+| RQNF08 | O **sistema** deve **prevenir tentativas de invasões**, **validando os IPs de origem a cada 5 segundos**. |
+| RQNF09 | O **agente** deve **acessar a plataforma através de navegadores da web**. |
+| RQNF10 | O **sistema** deve **filtrar emails suspeitos**, **com uma taxa de 70% de precisão**. |
+| RQNF11 | O **supervisor** deve **visualizar dados**, **apenas do seu centro de custo**. |
+| RQNF12 | O **sistema** deve **realizar o processamento dos emails em até 10 minutos**. |
+| RQNF13 | O **sistema** deve **realizar uma verificação de inatividade a cada 5 minutos na troca de mensagens**. |
+| RQNF14 | O **sistema** deve **garantir a troca de mensagens em até 1 minuto**, **para não prejudicar o atendimento**. |
+| RQNF15 | O **sistema** deve **garantir o atendimento de 1000 clientes simultâneos sem perda de desempenho**. |
+| RQNF16 | O **agente** deve **estacionar os atendimentos em standby**, **para receber novos atendimentos**. |
+
 ### Matriz de Rastreabilidade

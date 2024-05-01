@@ -1,16 +1,21 @@
 **PLATAFORMA HÓRUS**
 
 <details>
-<summary># Integrantes do Grupo</summary>
+<summary>Integrantes</summary>
 
-* RGM **37108182** - Anderson Torres Junior
-* RGM **36913103** - Eduardo Diego Salustiano
-* RGM **37298135** - João Paulo Bertagia
-* RGM **38988879** - Matheus Gustavo Saldanha
-* RGM **37996622** - Vinicius Mulling
+```ruby
+* RGM 37108182 - Anderson Torres Junior
+* RGM 36913103 - Eduardo Diego Salustiano
+* RGM 37298135 - João Paulo Bertagia
+* RGM 38988879 - Matheus Gustavo Saldanha
+* RGM 37996622 - Vinicius Mulling
+```
 </details>
 
-## Atividades: [A2] Entrega 1 ‐ Definição do Projeto
+<details>
+<summary>Atividades: [A2] Entrega 1</summary>
+
+## Definição do Projeto
 
 - **Empresa**: _High Comunication LTDA_.
 - **Software**: **_Horus_**
@@ -35,8 +40,12 @@
 * _Valorizar perspectivas diversas para inovação e inclusão._
 * _Buscar constantemente maneiras de melhorar e evoluir._
 * _Integrar práticas ecológicas nas operações._
+</details>
 
-## Atividades: [A2] Entrega 2 ‐ BPMN (as is & to be)
+<details>
+<summary>Atividades: [A2] Entrega 2</summary>
+
+## BPMN (as is & to be)
 
 [BPMN - as is](https://drive.google.com/file/d/1I-hrg4CliSGo2UV6GyTr9KfpgxuFyIf9/view?usp=sharing)
 
@@ -45,24 +54,28 @@
 [BMPN - to be](https://drive.google.com/file/d/10iwupeMGehemXjeI03N-oQQbiBdUbbXa/view?usp=sharing)
 
 ![Diagrama TO BE](https://i.ibb.co/rFHMMrQ/Atividade02-TOBE-drawio.png)
+</details>
 
-## Atividades: [A2] Entrega 3 ‐ Requisitos do Sistema
+<details>
+<summary>Atividades: [A2] Entrega 3</summary>
 
-**Glossário**
-<br>
-<br>**Browser**: Navegador de Internet (Chrome, Firefox, Edge, Opera).
-<br>**Centro de Cust**o – Setor, equipe ou grupo de trabalho.
-<br>**ChatBOT**: Assistente de Chat, Robô de atendimento automático de mensagem.
-<br>**Dashboard**: Painel de informações, Indicadores, Métricas.
-<br>**HTTPS**: Hypertext Transfer Protocol Secure (Protocolo de Transferência de Hipertexto Seguro).
-<br>**Login**: Início de Sessão no sistema com suas credenciais.
-<br>**Logout**: Encerramento da Sessão.
-<br>**PABX**: Servidor de telefonia.
-<br>**Ramal**: Ferramenta de comunicação interna, Número direto do agente ou supervisor.
-<br>**Sessão**: Período em que o Agente, Supervisor ou Administrador fica logado no sistema.
-<br>**SSL**: Protocolo de segurança que cria um link criptografado entre um servidor Web e um navegador Web.
-<br>**URA**: Unidade de Resposta Audível, Assistente de Voz;.
-<br>**VOIP**: Tecnologia de telefonia através da conexão de internet.
+## Requisitos do Sistema
+
+### Glossário
+
+>**Browser**: Navegador de Internet (Chrome, Firefox, Edge, Opera).
+><br>**Centro de Cust**o – Setor, equipe ou grupo de trabalho.
+><br>**ChatBOT**: Assistente de Chat, Robô de atendimento automático de mensagem.
+><br>**Dashboard**: Painel de informações, Indicadores, Métricas.
+><br>**HTTPS**: Hypertext Transfer Protocol Secure (Protocolo de Transferência de Hipertexto Seguro).
+><br>**Login**: Início de Sessão no sistema com suas credenciais.
+><br>**Logout**: Encerramento da Sessão.
+><br>**PABX**: Servidor de telefonia.
+><br>**Ramal**: Ferramenta de comunicação interna, Número direto do agente ou supervisor.
+><br>**Sessão**: Período em que o Agente, Supervisor ou Administrador fica logado no sistema.
+><br>**SSL**: Protocolo de segurança que cria um link criptografado entre um servidor Web e um navegador Web.
+><br>**URA**: Unidade de Resposta Audível, Assistente de Voz;.
+><br>**VOIP**: Tecnologia de telefonia através da conexão de internet.
 
 ### Estórias do Usuário (US - User Stories)
 
@@ -180,3 +193,4 @@
 | **US14** | **X** | | **X** | | |
 | **US15** | | | | | |
 | **US16** | | | | | |
+</details>

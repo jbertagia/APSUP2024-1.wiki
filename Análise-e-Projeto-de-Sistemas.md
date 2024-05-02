@@ -63,44 +63,44 @@
 
 ### Glossário
 
->**Browser**: Navegador de Internet (Chrome, Firefox, Edge, Opera).
-><br>**Centro de Cust**o – Setor, equipe ou grupo de trabalho.
-><br>**ChatBOT**: Assistente de Chat, Robô de atendimento automático de mensagem.
-><br>**Dashboard**: Painel de informações, Indicadores, Métricas.
-><br>**HTTPS**: Hypertext Transfer Protocol Secure (Protocolo de Transferência de Hipertexto Seguro).
-><br>**Login**: Início de Sessão no sistema com suas credenciais.
-><br>**Logout**: Encerramento da Sessão.
-><br>**PABX**: Servidor de telefonia.
-><br>**Ramal**: Ferramenta de comunicação interna, Número direto do agente ou supervisor.
-><br>**Sessão**: Período em que o Agente, Supervisor ou Administrador fica logado no sistema.
-><br>**SSL**: Protocolo de segurança que cria um link criptografado entre um servidor Web e um navegador Web.
-><br>**URA**: Unidade de Resposta Audível, Assistente de Voz;.
-><br>**VOIP**: Tecnologia de telefonia através da conexão de internet.
+| Palavra | Significado |
+|---------|-------------|
+| **Browser** | Navegador de Internet (Chrome, Firefox, Edge, Opera). |
+| **Centro de Custo** | Setor, equipe ou grupo de trabalho. |
+| **ChatBOT** | Assistente de Chat, Robô de atendimento automático de mensagem. |
+| **Dashboard** | Painel de informações, Indicadores, Métricas. |
+| **HTTPS** | Hypertext Transfer Protocol Secure (Protocolo de Transferência de Hipertexto Seguro). |
+| **Login** | Início de Sessão no sistema com suas credenciais. |
+| **Logout** | Encerramento da Sessão. |
+| **PABX** | Servidor de telefonia. |
+| **Ramal** | Ferramenta de comunicação interna, Número direto do agente ou supervisor. |
+| **Sessão** | Período em que o Agente, Supervisor ou Administrador fica logado no sistema. |
+| **SSL** | Protocolo de segurança que cria um link criptografado entre um servidor Web e um navegador Web. |
+| **URA** | Unidade de Resposta Audível, Assistente de Voz. |
+| **VOIP** | Tecnologia de telefonia através da conexão de internet. |
 
 ### Estórias do Usuário (US - User Stories)
 
-| US | Descrição |
-|----|-----------|
-| US01 | Como **agente**, eu **quero atender clientes por telefone** para **realizar uma tratativa rápida**. |
-| US02 | Como **supervisor**, eu **quero monitorar as ligações** para **qualificar o atendimento realizado**. |
-| US03 | Como **supervisor**, eu **quero gerar relatórios** para **avaliar o atendimento dos agentes**. |
-| US04 | Como **agente**, eu **quero poder visualizar meu histórico de atendimento** para **acompanhar meu progresso**. |
-| US05 | Como **supervisor**, eu **quero ter acesso a relatórios de desempenho** para **identificar pontos de melhoria no atendimento**. |
-| US06 | Como **analista de dados**, eu **quero poder exportar relatórios** para **ter maior gerenciamento dos dados**. |
-| US07 | Como **analista de marketing**, eu **quero relatórios de utilização de módulos,** para **criar campanhas direcionadas**. |
-| US08 | Como **gerente de qualidade**, eu **quero criar templates de monitoria,** para **agilizar o feedback aos agentes**. |
-| US09 | Como **administrador**, eu **quero configurar contas de e-mail,** para **direcionar os atendimentos aos agentes**. |
-| US10 | Como **supervisor**, eu **quero estar em cópia oculta dos e-mails enviados,** para **intervir no atendimento caso necessário**. |
-| US11 | Como **supervisor**, eu **quero baixar um arquivo com toda a tratativa do atendimento,** para **utilizar no feedback individual dos agentes**. |
-| US12 | Como **agente**, eu **quero ter uma lista de contatos,** para **ter mais agilidade no contato**. |
-| US13 | Como **administrador**, eu **quero programar o chatbot,** para **otimizar o fluxo de atendimento**. |
-| US14 | Como **agente**, eu **quero utilizar emojis,** para **personalizar o atendimento ao meu cliente**. |
-| US15 | Como **supervisor**, eu **quero visualizar o atendimento por chat em tempo real,** para **intervir no atendimento caso necessário**. |
-| US16 | Como **agente**, eu **quero ter acesso aos dados do cliente,** para **poder personalizar meu atendimento**. |
-| US17 | Como **cliente**, eu **quero poder avaliar meu atendimento**, para **poder ajudar a melhorar os serviços prestados pela empresa**. |
-| US18 | Como **supervisor**, eu **quero um aviso visual na conversa sobre palavras negativas**, para **intervir rapidamente no atendimento**. |
-| US19 | Como **supervisor**, eu **quero poder baixar a gravação ou arquivo do atendimento**, para **fornecer ao cliente que solicite informando o protocolo gerado**. |
-| US20 | Como **cliente**, eu **quero poder solicitar contato com um supervisor**, para **ter confiança de que minha questão será tratada com prioridade**. |
+> **US01**: Como **agente**, eu **quero atender clientes por telefone** para **realizar uma tratativa rápida**.<br>
+> **US02**: Como **supervisor**, eu **quero monitorar as ligações** para **qualificar o atendimento realizado**.<br>
+> **US03**: Como **supervisor**, eu **quero gerar relatórios** para **avaliar o atendimento dos agentes**.<br>
+> **US04**: Como **agente**, eu **quero poder visualizar meu histórico de atendimento** para **acompanhar meu progresso**.<br>
+> **US05**: Como **supervisor**, eu **quero ter acesso a relatórios de desempenho** para **identificar pontos de melhoria no atendimento**.<br>
+> **US06**: Como **analista de dados**, eu **quero poder exportar relatórios** para **ter maior gerenciamento dos dados**.<br>
+> **US07**: Como **analista de marketing**, eu **quero relatórios de utilização de módulos,** para **criar campanhas direcionadas**.<br>
+> **US08**: Como **gerente de qualidade**, eu **quero criar templates de monitoria,** para **agilizar o feedback aos agentes**.<br>
+> **US09**: Como **administrador**, eu **quero configurar contas de e-mail,** para **direcionar os atendimentos aos agentes**.<br>
+> **US10**: Como **supervisor**, eu **quero estar em cópia oculta dos e-mails enviados,** para **intervir no atendimento caso necessário**.<br>
+> **US11**: Como **supervisor**, eu **quero baixar um arquivo com toda a tratativa do atendimento,** para **utilizar no feedback individual dos agentes**. <br>
+> **US12**: Como **agente**, eu **quero ter uma lista de contatos,** para **ter mais agilidade no contato**.<br>
+> **US13**: Como **administrador**, eu **quero programar o chatbot,** para **otimizar o fluxo de atendimento**.<br>
+> **US14**: Como **agente**, eu **quero utilizar emojis,** para **personalizar o atendimento ao meu cliente**.<br>
+> **US15**: Como **supervisor**, eu **quero visualizar o atendimento por chat em tempo real,** para **intervir no atendimento caso necessário**.<br>
+> **US16**: Como **agente**, eu **quero ter acesso aos dados do cliente,** para **poder personalizar meu atendimento**.<br>
+> **US17**: Como **cliente**, eu **quero poder avaliar meu atendimento**, para **poder ajudar a melhorar os serviços prestados pela empresa**.<br>
+> **US18**: Como **supervisor**, eu **quero um aviso visual na conversa sobre palavras negativas**, para **intervir rapidamente no atendimento**.<br>
+> **US19**: Como **supervisor**, eu **quero poder baixar a gravação ou arquivo do atendimento**, para **fornecer ao cliente que solicite informando o protocolo gerado**.<br>
+> **US20**: Como **cliente**, eu **quero poder solicitar contato com um supervisor**, para **ter confiança de que minha questão será tratada com prioridade**.<br>
 
 ### Requisitos Funcionais
 
@@ -171,28 +171,26 @@
 
 ### Requisitos Não Funcionais
 
-| RGNF | Descrição |
-|------|-----------|
-| RQNF01 | O **agente** deve **permitir notificações do sistema operacional**, **para receber avisos importantes**. |
-| RQNF02 | O **agente** deve **dar permissão aos dispositivos de voz ao browser**, **para troca de áudio nas ligações**. |
-| RQNF03 | O **sistema** deve **finalizar as sessões inativas após 60 minutos**, **para garantir o logoff do agente**. |
-| RQNF04 | O **sistema** deve **garantir disponibilidade contínua**, **com um tempo de inatividade de no máximo 30 minutos**. |
-| RQNF05 | O **sistema** deve **garantir uma disponibilidade mínima de 99% do **sistema****, **durante todo o horário comercial**. |
-| RQNF06 | O **sistema** deve **responder a todas as requisições em menos de 5 segundos**. |
-| RQNF07 | O **sistema** deve **forçar o acesso via HTTPS**, **para garantir a segurança SSL**. |
-| RQNF08 | O **sistema** deve **prevenir tentativas de invasões**, **validando os IPs de origem a cada 5 segundos**. |
-| RQNF09 | O **agente** deve **acessar a plataforma através de navegadores da web**. |
-| RQNF10 | O **sistema** deve **filtrar emails suspeitos**, **com uma taxa de 70% de precisão**. |
-| RQNF11 | O **supervisor** deve **visualizar dados**, **apenas do seu centro de custo**. |
-| RQNF12 | O **sistema** deve **realizar o processamento dos emails em até 10 minutos**. |
-| RQNF13 | O **sistema** deve **realizar uma verificação de inatividade a cada 5 minutos na troca de mensagens**. |
-| RQNF14 | O **sistema** deve **garantir a troca de mensagens em até 1 minuto**, **para não prejudicar o atendimento**. |
-| RQNF15 | O **sistema** deve **garantir o atendimento de 1000 clientes simultâneos sem perda de desempenho**. |
-| RQNF16 | O **agente** deve **estacionar os atendimentos em standby**, **para receber novos atendimentos**. |
-| RQNF17 | **O sistema** deve **atender as leis de proteção de dados como LGPD ou GDPR**. |
-| RQNF18 | **O chatbot** deve **ter um fluxo simples e direto**, **sendo possível a resolução do atendimento com no máximo 6 interações**. |
-| RQNF19 | **O sistema** deve **ser desenvolvido de maneira sustentável**, **otimizando o uso de recursos de hardware e energia**. |
-| RQNF20 | **O sistema** deve **criptografas todos atendimentos salvos**, **garantindo a confidencialidade**. |
+> **RQNF01**: O **agente** deve **permitir notificações do sistema operacional**, **para receber avisos importantes**.<br>
+> **RQNF02**: O **agente** deve **dar permissão aos dispositivos de voz ao browser**, **para troca de áudio nas ligações**.<br>
+> **RQNF03**: O **sistema** deve **finalizar as sessões inativas após 60 minutos**, **para garantir o logoff do agente**.<br>
+> **RQNF04**: O **sistema** deve **garantir disponibilidade contínua**, **com um tempo de inatividade de no máximo 30 minutos**.<br>
+> **RQNF05**: O **sistema** deve **garantir uma disponibilidade mínima de 99% do **sistema****, **durante todo o horário comercial**.<br>
+> **RQNF06**: O **sistema** deve **responder a todas as requisições em menos de 5 segundos**.<br>
+> **RQNF07**: O **sistema** deve **forçar o acesso via HTTPS**, **para garantir a segurança SSL**.<br>
+> **RQNF08**: O **sistema** deve **prevenir tentativas de invasões**, **validando os IPs de origem a cada 5 segundos**.<br>
+> **RQNF09**: O **agente** deve **acessar a plataforma através de navegadores da web**.<br>
+> **RQNF10**: O **sistema** deve **filtrar emails suspeitos**, **com uma taxa de 70% de precisão**.<br>
+> **RQNF11**: O **supervisor** deve **visualizar dados**, **apenas do seu centro de custo**.<br>
+> **RQNF12**: O **sistema** deve **realizar o processamento dos emails em até 10 minutos**.<br>
+> **RQNF13**: O **sistema** deve **realizar uma verificação de inatividade a cada 5 minutos na troca de mensagens**.<br>
+> **RQNF14**: O **sistema** deve **garantir a troca de mensagens em até 1 minuto**, **para não prejudicar o atendimento**.<br>
+> **RQNF15**: O **sistema** deve **garantir o atendimento de 1000 clientes simultâneos sem perda de desempenho**.<br>
+> **RQNF16**: O **agente** deve **estacionar os atendimentos em standby**, **para receber novos atendimentos**.<br>
+> **RQNF17**: O **sistema** deve **atender as leis de proteção de dados como LGPD ou GDPR**.<br>
+> **RQNF18**: O **chatbot** deve **ter um fluxo simples e direto**, **sendo possível a resolução do atendimento com no máximo 6 interações**.<br>
+> **RQNF19**: O **sistema** deve **ser desenvolvido de maneira sustentável**, **otimizando o uso de recursos de hardware e energia**.<br>
+> **RQNF20**: O **sistema** deve **criptografas todos atendimentos salvos**, **garantindo a confidencialidade**.
 
 ### Matriz de Rastreabilidade
 

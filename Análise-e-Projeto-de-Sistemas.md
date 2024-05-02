@@ -97,6 +97,10 @@
 | US14 | Como **agente**, eu **quero utilizar emojis,** para **personalizar o atendimento ao meu cliente**. |
 | US15 | Como **supervisor**, eu **quero visualizar o atendimento por chat em tempo real,** para **intervir no atendimento caso necessário**. |
 | US16 | Como **agente**, eu **quero ter acesso aos dados do cliente,** para **poder personalizar meu atendimento**. |
+| US17 | Como **cliente**, eu **quero poder avaliar meu atendimento**, para **poder ajudar a melhorar os serviços prestados pela empresa**. |
+| US18 | Como **supervisor**, eu **quero um aviso visual na conversa sobre palavras negativas**, para **intervir rapidamente no atendimento**. |
+| US19 | Como **supervisor**, eu **quero poder baixar a gravação ou arquivo do atendimento**, para **fornecer ao cliente que solicite informando o protocolo gerado**. |
+| US20 | Como **cliente**, eu **quero poder solicitar contato com um supervisor**, para **ter confiança de que minha questão será tratada com prioridade**. |
 
 ### Requisitos Funcionais
 
@@ -111,7 +115,7 @@
 |Ação | Vocaliza menu de atendimento e solicita dados de identificação do cliente, gera um protocolo de atendimento, direciona atendimento para ramal do agente, grava a conversa, finaliza atendimento, gera gravação da conversa. |
 |Pré Condição | Entrar em contato pelo telefone receptivo. |
 |Pós Condição | Gerar protocolo de atendimento e gravação da ligação. |
-|Efeitos | Colaterais Má qualidade do áudio devido a condições adversas da telefonia do cliente ou de massivas das operadoras fornecedoras de linha telefônica. |
+|Efeitos Colaterais | Má qualidade do áudio devido a condições adversas da telefonia do cliente ou de massivas das operadoras fornecedoras de linha telefônica. |
 
 |RQF02 | Relatório de Atendimento |
 |------|--------------------------|
@@ -152,6 +156,19 @@
 |Pós Condição | Gera protocolo de atendimento e registro de conversa. |
 |Efeitos Colaterais | Devido a um fluxo de atendimento não previsto o robô pode não dar a sequência adequada ao atendimento automático. |
 
+|RQF05 | Protocolo de Atendimento |
+|------|--------------------------|
+|Função | Emissão de protocolo. |
+|Descrição | Disponibilizar a emissão de um protocolo único para todo atendimento feito entre o cliente e o agente. |
+|Entradas | Ligação, mensagem ou e-mail. |
+|Origem | Cliente entra em contato. |
+|Saídas | Protocolo único gerado após a interação. |
+|Destino | Vocalização em ligação, mensagem ou e-mail. |
+|Ação | Quando cliente entra em contato automaticamente é gerado um protocolo do atendimento, esse protocolo repassado para o agente e fica armazenado no banco de dados. |
+|Pré Condição | O cliente entrar em contato. |
+|Pós Condição | O protocolo fica armazenado para uma futura consulta e é disponibilizado para o cliente. |
+|Efeitos Colaterais | Nenhum |
+
 ### Requisitos Não Funcionais
 
 | RGNF | Descrição |
@@ -172,6 +189,10 @@
 | RQNF14 | O **sistema** deve **garantir a troca de mensagens em até 1 minuto**, **para não prejudicar o atendimento**. |
 | RQNF15 | O **sistema** deve **garantir o atendimento de 1000 clientes simultâneos sem perda de desempenho**. |
 | RQNF16 | O **agente** deve **estacionar os atendimentos em standby**, **para receber novos atendimentos**. |
+| RQNF17 | **O sistema** deve **atender as leis de proteção de dados como LGPD ou GDPR**. |
+| RQNF18 | **O chatbot** deve **ter um fluxo simples e direto**, **sendo possível a resolução do atendimento com no máximo 6 interações**. |
+| RQNF19 | **O sistema** deve **ser desenvolvido de maneira sustentável**, **otimizando o uso de recursos de hardware e energia**. |
+| RQNF20 | **O sistema** deve **criptografas todos atendimentos salvos**, **garantindo a confidencialidade**. |
 
 ### Matriz de Rastreabilidade
 

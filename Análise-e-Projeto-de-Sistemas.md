@@ -233,10 +233,10 @@ Software: Horus.
 
 ## Casos de Uso
 
-### Requisito A1: O sistema permitirá que o agente realize um atendimento, desde que um cliente realize contato por telefone.
-
+>Requisito A1: O sistema permitirá que o agente realize um atendimento, desde que um cliente realize contato por telefone.
+>
 >Caso de Uso: UC001 – Atendimento por Telefone.<br>
-
+>
 | **Campo** | **Descrição** |
 |:-------------|:----------------|
 |Resquisitos Relacionados | Requisitos 01 e 05. |
@@ -269,8 +269,8 @@ Software: Horus.
 | 5.2 | O robô informa ao cliente que um agente retornará o contato. |
 | 5.3 | O atendimento é encerrado. |
 
-### Requisito A2: O sistema gera um protocolo do atendimento, desde que um cliente entre em contato.
-
+> Requisito A2: O sistema gera um protocolo do atendimento, desde que um cliente entre em contato.
+>
 >Caso de Uso: UC002 – Gerar Protocolo.<br>
 
 |**Campo** |**Descrição**|

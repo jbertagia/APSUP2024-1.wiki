@@ -44,9 +44,9 @@ Software: Horus.
 </details>
 
 <details>
-<summary>Atividades: [A2] Entrega 2 (BMPN)</summary>
+<summary>Atividades: [A2] Entrega 2 (Modelagem BMPN)</summary>
 
-## Diagrama BPMN (as is & to be)
+## Modelos BPMN (as is & to be)
 
 [BPMN - as is](https://drive.google.com/file/d/1I-hrg4CliSGo2UV6GyTr9KfpgxuFyIf9/view?usp=sharing)
 

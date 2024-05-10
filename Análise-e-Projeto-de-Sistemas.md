@@ -217,3 +217,12 @@
 | **US19** | | | | | **X** |
 | **US20** | | | | | |
 </details>
+
+<details>
+<summary>Casos de Uso</summary>
+
+## Diagrama dos Casos de Uso
+
+## Casos de Uso
+
+</details>

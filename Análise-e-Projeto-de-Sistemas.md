@@ -13,22 +13,22 @@
 </details>
 
 <details>
-<summary>Atividades: [A2] Entrega 1</summary>
+<summary>Atividades: [A2] Entrega 1 (Definição do Projeto)</summary>
 
-## Definição do Projeto
+```ruby
+Empresa: High Comunication LTDA.
+Software: Horus.
+```
 
-- **Empresa**: _High Comunication LTDA_.
-- **Software**: **_Horus_**
-
-### MISSÃO da sua empresa.
+## MISSÃO da sua empresa.
 
 - _Proporcionar através da integração de diversos canais um atendimento com excelência e qualidade._
 
-### VISÃO da sua empresa.
+## VISÃO da sua empresa.
 
 - _Nossa visão é ser o principal facilitador da comunicação entre os sistemas de atendimento ao cliente_
 
-### VALORES da empresa.
+## VALORES da empresa.
 
 * _Priorizar a satisfação do cliente em todos os canais._
 * _Comunicação aberta e clara para construir confiança._
@@ -43,9 +43,9 @@
 </details>
 
 <details>
-<summary>Atividades: [A2] Entrega 2</summary>
+<summary>Atividades: [A2] Entrega 2 (BMPN)</summary>
 
-## BPMN (as is & to be)
+## Diagrama BPMN (as is & to be)
 
 [BPMN - as is](https://drive.google.com/file/d/1I-hrg4CliSGo2UV6GyTr9KfpgxuFyIf9/view?usp=sharing)
 
@@ -57,11 +57,9 @@
 </details>
 
 <details>
-<summary>Atividades: [A2] Entrega 3</summary>
+<summary>Atividades: [A2] Entrega 3 (Requisitos do Sistema)</summary>
 
-## Requisitos do Sistema
-
-### Glossário
+## Glossário
 
 | Palavra | Significado |
 |---------|-------------|
@@ -79,7 +77,7 @@
 | **URA** | Unidade de Resposta Audível, Assistente de Voz. |
 | **VOIP** | Tecnologia de telefonia através da conexão de internet. |
 
-### Estórias do Usuário (US - User Stories)
+## Estórias do Usuário (US - User Stories)
 
 > **US01**: Como **agente**, eu **quero atender clientes por telefone** para **realizar uma tratativa rápida**.<br>
 > **US02**: Como **supervisor**, eu **quero monitorar as ligações** para **qualificar o atendimento realizado**.<br>
@@ -102,7 +100,7 @@
 > **US19**: Como **supervisor**, eu **quero poder baixar a gravação ou arquivo do atendimento**, para **fornecer ao cliente que solicite informando o protocolo gerado**.<br>
 > **US20**: Como **cliente**, eu **quero poder solicitar contato com um supervisor**, para **ter confiança de que minha questão será tratada com prioridade**.<br>
 
-### Requisitos Funcionais
+## Requisitos Funcionais
 
 |RQF01 | Atendimento por Voz |
 |------|---------------------|
@@ -169,7 +167,7 @@
 |Pós Condição | O protocolo fica armazenado para uma futura consulta e é disponibilizado para o cliente. |
 |Efeitos Colaterais | Nenhum |
 
-### Requisitos Não Funcionais
+## Requisitos Não Funcionais
 
 > **RQNF01**: O **agente** deve **permitir notificações do sistema operacional**, **para receber avisos importantes**.<br>
 > **RQNF02**: O **agente** deve **dar permissão aos dispositivos de voz ao browser**, **para troca de áudio nas ligações**.<br>
@@ -192,7 +190,7 @@
 > **RQNF19**: O **sistema** deve **ser desenvolvido de maneira sustentável**, **otimizando o uso de recursos de hardware e energia**.<br>
 > **RQNF20**: O **sistema** deve **criptografas todos atendimentos salvos**, **garantindo a confidencialidade**.
 
-### Matriz de Rastreabilidade
+## Matriz de Rastreabilidade
 
 | | **RQF01** | **RQF02** | **RQF03** | **RQF04** | **RQF05** |
 |:-|:-------:|:-------:|:-------:|:-------:|:-------:|
@@ -219,7 +217,7 @@
 </details>
 
 <details>
-<summary>Casos de Uso</summary>
+<summary>Atividades: [A2] Entrega 4 (Casos de Uso)</summary>
 
 ## Diagrama dos Casos de Uso
 
@@ -228,5 +226,186 @@
 ![Diagrama](https://i.ibb.co/Cm6s4C0/diagrama.jpg)
 
 ## Casos de Uso
+
+### Requisito A1: O sistema permitirá que o agente realize um atendimento, desde que um cliente realize contato por telefone.
+
+>Caso de Uso: UC001 – Atendimento por Telefone.<br>
+
+| **Campo** | **Descrição** |
+|:-------------|:----------------|
+|Resquisitos Relacionados | Requisitos 01 e 05. |
+|Descrição Detalhada | Cliente entra em contato para efetuar uma solicit**Ação** ou abrir chamado. |
+|Pré Condição | Cliente precisa realizar lig**Ação** para o número receptivo. |
+|Pós Condição de Sucesso | Agente realiza atendimento. |
+|Pós Condição de Falha | Informa que um agente retornará o contato. |
+|Atores Principais | Agente, Sistema. |
+|Atores Secundários | Cliente. |
+|Gatilho | Cliente entrar em contato. |
+|Casos Incluídos | Nenhum. |
+
+>**Fluxo Principal**
+
+| **Passo** | **Ação** |
+|:-----------:|:-----------|
+| 01 | O cliente entra em contato através do número receptivo. |
+| 02 | O cliente seleciona a opção do setor que deseja contato. |
+| 03 | O robô direciona o cliente para um agente disponível. |
+| 04 | O sistema gera um protocolo. |
+| 05 | O agente recebe a transferência. |
+| 06 | O agente efetua o atendimento. |
+| 07 | O atendimento é encerrado. |
+
+>**Fluxo Alternativo**
+
+| **Passo** | **Ação** |
+|:-----------:|:-----------|
+| 5.1 | Nenhum agente disponível para atendimento. |
+| 5.2 | O robô informa ao cliente que um agente retornará o contato. |
+| 5.3 | O atendimento é encerrado. |
+
+### Requisito A2: O sistema gera um protocolo do atendimento, desde que um cliente entre em contato.
+
+>Caso de Uso: UC002 – Gerar Protocolo.<br>
+
+|**Campo** |**Descrição**|
+|:-------------|:----------------|
+|Resquisitos Relacionados | Requisitos 05. |
+|Descrição Detalhada | Ao iniciar um atendimento, o sistema gera um protocolo automaticamente. |
+|Pré Condição | Iniciar um atendimento. |
+|Pós Condição de Sucesso | Protocolo é gerado. |
+|Pós Condição de Falha | Não possui. |
+|Atores Principais | Sistema. |
+|Atores Secundários | Cliente. |
+|Gatilho | O cliente inicia um atendimento. |
+|Casos Incluídos | UC001. |
+
+>Fluxo Principal
+
+| **Passo** | **Ação** |
+|:-----------:|:-----------|
+| 01 | O cliente entra em contato através do número receptivo. |
+| 02 | O atendimento é iniciado. |
+| 03 | O sistema gera um protocolo. |
+
+### Requisito A3: O sistema informa o protocolo, desde que tenha sido gerado.
+
+>Caso de Uso: UC003 – Informar Protocolo.<br>
+
+| **Campo**  | **Descrição** |
+|:-------------|:----------------|
+|Resquisitos Relacionados | Requisito 05. |
+|Descrição Detalhada | Ao ser gerado um protocolo, ele é vocalizado par ao cliente. |
+|Pré Condição | Protocolo ser gerado. |
+|Pós Condição de Sucesso | Vocaliz**Ação** do protocolo para o cliente. |
+|Pós Condição de Falha | Não possui. |
+|Atores Principais | Sistema. |
+|Atores Secundários | Cliente |
+|Gatilho | Protocolo ser gerado. |
+|Casos Incluídos | UC001, UC002. |
+
+>Fluxo Principal
+
+| **Passo** | **Ação** |
+|:-----------:|:-----------|
+| 01 | Protocolo é gerado. |
+| 02 | Protocolo é vocalizado. |
+
+### Requisito A4: O cliente solicita a grav**Ação** de um atendimento anterior, desde que esteja em um atendimento.
+
+>Caso de Uso: UC004 – Solicitar Grav**Ação**.<br>
+
+| **Campo**  | **Descrição** |
+|:-------------|:----------------|
+|Resquisitos Relacionados | Requisito 01 e 05. |
+|Descrição Detalhada | O cliente entra em contato, solicitando a grav**Ação** de um atendimento finalizado. |
+|Pré Condição | Possuir o protocolo desse atendimento. |
+|Pós Condição de Sucesso | Solicit**Ação** é atendida. |
+|Pós Condição de Falha | Solicit**Ação** não é atendida. |
+|Atores Principais | Agente. |
+|Atores Secundários | Cliente. |
+|Gatilho | Solicitar grav**Ação**. |
+|Casos Incluídos | UC001. |
+
+>Fluxo Principal
+
+| **Passo** | **Ação** |
+|:-----------:|:-----------|
+| 01 | Cliente entra em contato. |
+| 02 | Agente recebe o atendimento. |
+| 03 | Cliente solicita gravação de atendimento anterior. |
+| 04 | Agente solicita o protocolo do atendimento anterior. |
+| 05 | Cliente informa protocolo. |
+
+>Fluxo Alternativo
+
+| **Passo** | **Ação** |
+|:-----------:|:-----------|
+| 4.1 | Agente solicita o protocolo do atendimento anterior. |
+| 4.2 | Cliente não possui protocolo. |
+
+### Requisito A5: O sistema realizará a validação de um protocolo, desde que ele seja informado
+
+>Caso de Uso: UC005 – Validar Protocolo.<br>
+
+| **Campo**  | **Descrição** |
+|:-------------|:----------------|
+|Resquisitos Relacionados | Requisito 01 e 05. |
+|Descrição Detalhada | Sistema valida o protocolo informado na base de dados. |
+|Pré Condição | Agente registrar o protocolo informado pelo cliente. |
+|Pós Condição de Sucesso | Sistema valida o protocolo. |
+|Pós Condição de Falha | Sistema não valida o protocolo. |
+|Atores Principais | Sistema. |
+|Atores Secundários | Agente. |
+|Gatilho | Protocolo do atendimento anterior. |
+|Casos Incluídos | UC001, UC004. |
+
+>Fluxo Principal
+
+| **Passo** | **Ação** |
+|:-----------:|:-----------|
+| 01 | Agente registra o protocolo informado pelo cliente. |
+| 02 | Sistema efetua a validação do protocolo. |
+
+>Fluxo Alternativo
+
+| **Passo** | **Ação** |
+|:-----------:|:-----------|
+| 1.1 | Agente registra o protocolo informado pelo cliente. |
+| 1.2 | Sistema não efetua a validação do protocolo. |
+
+### Requisito A6: O sistema permitirá que o agente envie a gravação de um atendimento finalizado a um cliente, desde que o sistema tenha validado o protocolo registrado.
+
+>Caso de Uso: UC006 – Envio de Gravação.<br>
+
+| **Campo**  | **Descrição** |
+|:-------------|:----------------|
+|Resquisitos Relacionados | Requisitos 01 e 05. |
+|Descrição Detalhada | Cliente entra em contato solicitando a gravação de um atendimento anterior, o agente solicita o protocolo desse atendimento, registra o protocolo, o sistema faz a validação do protocolo e envia a gravação para o cliente. |
+|Pré Condição | Possuir o protocolo válido do atendimento. |
+|Pós Condição de Sucesso | A gravação é enviada para o e-mail de cadastro do cliente. |
+|Pós Condição de Falha | A gravação não é enviada ao cliente. |
+|Atores Principais | Agente, Sistema. |
+|Atores Secundários | Cliente. |
+|Gatilho | O cliente solicita o envio da gravação. |
+|Casos Incluídos | UC001, UC004, UC005, UC006. |
+
+>Fluxo Principal
+
+| **Passo** | **Ação** |
+|:-----------:|:-----------|
+| 01 | O cliente entra em contato e solicita a gravação de um atendimento anterior. |
+| 02 | O agente solicita o protocolo do atendimento. |
+| 03 | O cliente fornece o protocolo. |
+| 04 | O agente registra o protocolo. |
+| 05 | O sistema valida o protocolo. |
+| 06 | O sistema envia a gravação para o e-mail de cadastro do cliente. |
+
+>Fluxo Alternativo
+
+| **Passo** | **Ação** |
+|:-----------:|:-----------|
+| 4.1 | O agente registra o protocolo. |
+| 4.2 | O sistema não valida o protocolo |
+| 4.2 | O atendimento é finalizado. |
 
 </details>

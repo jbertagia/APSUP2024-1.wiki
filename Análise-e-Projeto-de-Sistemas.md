@@ -223,6 +223,10 @@
 
 ## Diagrama dos Casos de Uso
 
+[Diagrama](https://drive.google.com/file/d/1SdSOgvx7yZ-CCE36AM-e5HJmSczdRTkG/view?usp=sharing)
+
+![Diagrama](https://i.ibb.co/Cm6s4C0/diagrama.jpg)
+
 ## Casos de Uso
 
 </details>

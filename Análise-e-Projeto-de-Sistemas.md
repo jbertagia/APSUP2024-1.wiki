@@ -227,9 +227,9 @@ Software: Horus.
 
 ## Diagrama dos Casos de Uso
 
-[Diagrama](https://drive.google.com/file/d/1SdSOgvx7yZ-CCE36AM-e5HJmSczdRTkG/view?usp=sharing)
+[Diagrama](https://drive.google.com/file/d/1iHNsvo5RRgVSMowi40gkd5TlFwkuuTO_/view?usp=sharing)
 
-![Diagrama](https://i.ibb.co/Cm6s4C0/diagrama.jpg)
+![Diagrama](https://i.ibb.co/vVVSPG1/DIAGRAMA-DE-CASO-DE-USO.jpg)
 
 ## Casos de Uso
 

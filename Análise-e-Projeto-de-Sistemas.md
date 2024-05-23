@@ -240,11 +240,11 @@ Software: Horus.
 | **Campo** | **Descrição** |
 |:-------------|:----------------|
 |Resquisitos Relacionados | Requisitos 01 e 05. |
-|Descrição Detalhada | Cliente entra em contato para efetuar uma solicit**Ação** ou abrir chamado. |
-|Pré Condição | Cliente precisa realizar lig**Ação** para o número receptivo. |
+|Descrição Detalhada | Cliente entra em contato para efetuar uma solicitação ou abrir chamado. |
+|Pré Condição | Cliente precisa realizar ligação para o número receptivo. |
 |Pós Condição de Sucesso | Agente realiza atendimento. |
 |Pós Condição de Falha | Informa que um agente retornará o contato. |
-|Atores Principais | Agente, Sistema. |
+|Atores Principais | Agente. |
 |Atores Secundários | Cliente. |
 |Gatilho | Cliente entrar em contato. |
 |Casos Incluídos | Nenhum. |
@@ -299,10 +299,10 @@ Software: Horus.
 
 | **Campo**  | **Descrição** |
 |:-------------|:----------------|
-|Resquisitos Relacionados | Requisito 05. |
+|Requisitos Relacionados | Requisito 05. |
 |Descrição Detalhada | Ao ser gerado um protocolo, ele é vocalizado par ao cliente. |
 |Pré Condição | Protocolo ser gerado. |
-|Pós Condição de Sucesso | Vocaliz**Ação** do protocolo para o cliente. |
+|Pós Condição de Sucesso | Vocalização do protocolo para o cliente. |
 |Pós Condição de Falha | Não possui. |
 |Atores Principais | Sistema. |
 |Atores Secundários | Cliente |
@@ -316,20 +316,20 @@ Software: Horus.
 | 01 | Protocolo é gerado. |
 | 02 | Protocolo é vocalizado. |
 
-### Requisito A4: O cliente solicita a grav**Ação** de um atendimento anterior, desde que esteja em um atendimento.
+### Requisito A4: O cliente solicita a gravação de um atendimento anterior, desde que esteja em um atendimento.
 
->Caso de Uso: UC004 – Solicitar Grav**Ação**.<br>
+>Caso de Uso: UC004 – Solicitar Gravação.<br>
 
 | **Campo**  | **Descrição** |
 |:-------------|:----------------|
-|Resquisitos Relacionados | Requisito 01 e 05. |
-|Descrição Detalhada | O cliente entra em contato, solicitando a grav**Ação** de um atendimento finalizado. |
+|Requisitos Relacionados | Requisito 01 e 05. |
+|Descrição Detalhada | O cliente entra em contato, solicitando a gravação de um atendimento finalizado. |
 |Pré Condição | Possuir o protocolo desse atendimento. |
-|Pós Condição de Sucesso | Solicit**Ação** é atendida. |
-|Pós Condição de Falha | Solicit**Ação** não é atendida. |
+|Pós Condição de Sucesso | Solicitação é atendida. |
+|Pós Condição de Falha | Solicitação não é atendida. |
 |Atores Principais | Agente. |
 |Atores Secundários | Cliente. |
-|Gatilho | Solicitar grav**Ação**. |
+|Gatilho | Solicitar gravação. |
 |Casos Incluídos | UC001. |
 
 >Fluxo Principal
@@ -355,7 +355,7 @@ Software: Horus.
 
 | **Campo**  | **Descrição** |
 |:-------------|:----------------|
-|Resquisitos Relacionados | Requisito 01 e 05. |
+|Requisitos Relacionados | Requisito 01 e 05. |
 |Descrição Detalhada | Sistema valida o protocolo informado na base de dados. |
 |Pré Condição | Agente registrar o protocolo informado pelo cliente. |
 |Pós Condição de Sucesso | Sistema valida o protocolo. |
@@ -385,7 +385,7 @@ Software: Horus.
 
 | **Campo**  | **Descrição** |
 |:-------------|:----------------|
-|Resquisitos Relacionados | Requisitos 01 e 05. |
+|Requisitos Relacionados | Requisitos 01 e 05. |
 |Descrição Detalhada | Cliente entra em contato solicitando a gravação de um atendimento anterior, o agente solicita o protocolo desse atendimento, registra o protocolo, o sistema faz a validação do protocolo e envia a gravação para o cliente. |
 |Pré Condição | Possuir o protocolo válido do atendimento. |
 |Pós Condição de Sucesso | A gravação é enviada para o e-mail de cadastro do cliente. |

@@ -415,3 +415,12 @@ Software: Horus.
 | 4.2 | O atendimento é finalizado. |
 
 </details>
+
+<details>
+<summary>Atividades: [A2] Entrega 5 (Diagrama de Classe)</summary>
+
+[Diagrama de Classe](https://drive.google.com/file/d/1s1heGnpjmFYNpS_8S6lP52mTcDkI6ZDR/view?usp=drive_link)
+
+![Diagrama de Classe](https://i.ibb.co/HT8v0M0/A2-Entrega-5-diagrama-de-classe.png)
+
+</details
